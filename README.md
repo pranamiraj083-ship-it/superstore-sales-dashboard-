@@ -6,10 +6,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/01-homepage.png" alt="Superstore Sales Analytics home page" width="900">
-</p>
-
-<p align="center">
   <strong>Power BI Desktop</strong> · <strong>Power Query</strong> · <strong>Data Visualization</strong> · <strong>Business Intelligence</strong>
 </p>
 
@@ -330,14 +326,18 @@ Use this checklist before submitting the practical:
 - [ ] At least three descriptive Git commits.
 - [ ] Video link shared through Google Drive or an unlisted YouTube link.
 
-## 👩‍💻 Author
+## 👩‍💻 Author & Project Links
 
-**Project:** Superstore Sales Analytics  
-**Subject:** Power BI – Practical Report 1  
-**Institute:** Red & White Skill Education  
-**Dataset:** Sample Superstore Sales Dataset (Kaggle)
-
----
+| Detail | Information |
+|---|---|
+| Author | **Raj Kumar** |
+| GitHub Username | `pranamiraj083-ship-it` |
+| GitHub Profile | [github.com/pranamiraj083-ship-it](https://github.com/pranamiraj083-ship-it) |
+| Project Repository | [Superstore Sales Dashboard](https://github.com/pranamiraj083-ship-it/superstore-sales-dashboard-) |
+| Project | Superstore Sales Analytics |
+| Subject | Power BI – Practical Report 1 |
+| Institute | Red & White Skill Education |
+| Dataset | Sample Superstore Sales Dataset ([Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)) |
 
 <p align="center">
   <strong>SUPERSTORE SALES ANALYTICS</strong><br>
