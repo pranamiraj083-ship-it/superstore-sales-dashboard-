@@ -40,7 +40,7 @@ The project was developed as **Power BI Practical Report 1 (PR 1)** using the ta
 ### 1. Welcome / Home Page
 
 <p align="center">
-  <img src="assets/01-homepage.png" alt="Black and gold Superstore Analytics welcome page" width="900">
+  <img src="superstore sales dashboard/screen short/homepage.png" alt="Black and gold Superstore Analytics welcome page" width="900">
 </p>
 
 The landing page introduces the project with a premium black-and-gold design and two clear navigation areas:
