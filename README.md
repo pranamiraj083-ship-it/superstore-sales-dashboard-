@@ -51,7 +51,7 @@ The landing page introduces the project with a premium black-and-gold design and
 ### 2. Sales Performance Dashboard
 
 <p align="center">
-  <img src="assets/02-sales-dashboard.png" alt="Superstore sales dashboard with KPI cards, charts and slicers" width="900">
+  <img src="superstore sales dashboard/screen short/dashboard.png" alt="Superstore sales dashboard with KPI cards, charts and slicers" width="900">
 </p>
 
 The main dashboard provides a consolidated view of business performance.
@@ -79,7 +79,7 @@ The main dashboard provides a consolidated view of business performance.
 ### 3. Order Details
 
 <p align="center">
-  <img src="assets/03-order-details.png" alt="Detailed Superstore order table" width="900">
+  <img src="superstore sales dashboard/screen short/order detais.png" alt="Detailed Superstore order table" width="900">
 </p>
 
 The Order Details page provides a transaction-level view. The supplied screenshot shows fields such as:
@@ -235,11 +235,11 @@ The project brief lists 13 task groups. The report pages and supplied screenshot
 Organize the repository in the following way before publishing:
 
 ```text
-Superstore-Sales-Analytics/
+Superstore-Sales-dashboard/
 │
 ├── README.md
 │
-├── assets/
+├── screen short/
 │   ├── 01-homepage.png
 │   ├── 02-sales-dashboard.png
 │   └── 03-order-details.png
@@ -247,11 +247,9 @@ Superstore-Sales-Analytics/
 ├── data/
 │   └── Sample - Superstore.csv
 │
-├── report/
+├── power bi/
 │   └── Superstore_Sales_Analytics.pbix
-│
-└── theme/
-    └── superstore-theme.json
+
 ```
 
 The screenshots in `assets/` are included with this README package. Add your actual `.pbix` report and theme JSON file to the indicated folders if you have them. The PBIX and theme JSON were not part of the files supplied for preparing this README.
